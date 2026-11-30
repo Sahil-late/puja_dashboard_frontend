@@ -4,6 +4,7 @@ import mapData from '../../utils/cardComp/mapData'
 
 const cardsCom = () => {
     const { data }:any = compData()
+    console.log(data)
 
   return (
     <div className='w-full h-full flex justify-between sm:justify-center sm:gap-x-2 items-center flex-wrap text sm:text-sm text-xs '>
