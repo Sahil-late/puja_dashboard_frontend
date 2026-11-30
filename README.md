@@ -1,32 +1,113 @@
-# React + TypeScript + Vite
+# 🛕 Puja Booking Dashboard – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive admin dashboard designed to manage puja bookings, devotees, payments, and administrative operations.
 
-Currently, two official plugins are available:
+The application provides an intuitive interface for administrators to monitor booking activities and manage day-to-day operations efficiently.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+[View Live Dashboard](https://pujadashboardfrontend.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔗 Related Repository
 
-## Expanding the Oxlint configuration
+- **Backend:** [puja_dashboard_backend](https://github.com/Sahil-late/puja_dashboard_backend)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## 🚀 Tech Stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- React 19
+- TypeScript
+- Vite
+- React Router
+- Tailwind CSS
+- Recharts
+- Lucide React
+- React Toastify
+- GSAP
+
+## ✨ Features
+
+- Responsive admin dashboard.
+- Booking management interface.
+- Devotee management.
+- Payment management.
+- Dashboard analytics and charts.
+- Navigation using React Router.
+- Interactive UI components.
+- Notification and toast messages.
+
+## 📂 Project Structure
+
+```text
+src/
+├── pages/
+│   ├── home/
+│   ├── bookings/
+│   ├── management/
+│   ├── devotees/
+│   ├── payments/
+│   ├── settings/
+│   └── login/
+├── App.tsx
+└── App.css
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sahil-late/puja_dashboard_frontend.git
+```
+2. Navigate to the project
+
+```bash
+cd puja_dashboard_frontend
+```
+
+3. Install dependencies
+   
+```bash
+npm install
+```
+
+4. Configure environment variables
+
+Create a env file in the root directory.
+```bash
+VITE_API_BASE_URL=http://localhost: 3000
+```
+Use the exact environment variable name expected by the application's APd configuration.
+
+5. Start development server
+```bash
+npm run dev
+```
+
+6. Build for production
+
+```bash
+npm run build
+```
+
+## 📦 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build production application |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run lint checks |
+
+## 🚀 Deployment
+
+The frontend is deployed using Vercel.
+
+**Live URL:** [https://pujadashboardfrontend.vercel.app](https://pujadashboardfrontend.vercel.app)
+
+## 👨‍💻 Developer
+
+**Sahil Jayram Late**
+
+Full Stack Developer | MERN Stack | Next.js
+
+GitHub: [Sahil-late](https://github.com/Sahil-late)
