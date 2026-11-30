@@ -8,7 +8,7 @@ const Settings = () => {
   const [changePass, setChangePass] = useState<boolean>(false)
   const [addAdmin, setAddAdmin] = useState<boolean>(false)
   const [profileData, setProfileData] = useState<any>(null)
-  const [name, setName] = useState<String>('Admin')
+  const [name, setName] = useState<String|any>('Admin')
   const [pic, setPic] = useState<any>(null)
   const BACKEND_URI = import.meta.env.VITE_BACKEND_URI;
 
