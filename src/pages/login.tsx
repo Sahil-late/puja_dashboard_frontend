@@ -25,7 +25,7 @@ function Login() {
     const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
         try {
-            const res = await fetch('http://localhost:3000/admin/login', {
+            const res = await fetch(`${import.meta.env.VITE_BACKEND_URI}/admin/login`, {
                 method: 'POST',
                 credentials:'include',
                 headers: {
