@@ -38,9 +38,14 @@ const management = () => {
       );
       if (res.ok) {
         fetchPujas()
-      }
-    } catch (error) {
-      console.error(error);
+      } 
+      const data = await res.json()
+      let msg = data.msg
+      if (typeof data === 'string') msg = data
+      if (res.ok) ToastAlert({ msg, autoClose: 1000, theme: 'dark', type: 'success' })
+      else ToastAlert({ msg, autoClose: 1000, theme: 'dark', type: 'warning' })
+    } catch (error: any) {
+      ToastAlert({ msg: error, autoClose: 1000, theme: 'dark', type: 'error' })
     }
   };
 
@@ -49,7 +54,7 @@ const management = () => {
       const res = await FetchData(`puja/update?id=${puja._id}&status=${status}`)
       if (res.ok) {
         fetchPujas()
-      } 
+      }
       const data = await res.json()
       let msg = data.msg
       if (typeof data === 'string') msg = data
