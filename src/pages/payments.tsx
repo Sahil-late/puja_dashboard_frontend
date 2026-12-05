@@ -81,7 +81,7 @@ const reports = () => {
               <div className="right w-3/5 flex flex-col sm:flex-row gap-2 justify-center items-center">
                 <input onKeyDown={(e) => { if (e.key === 'Enter') searchBy(search) }} value={search} onChange={(e) => setSearch(e.target.value)} className='border mx-2 w-4/5 sm:w-3/5 placeholder:text-center' type="text" placeholder="search by anything" />
 
-                <button className='border w-fit px-2 bg-amber-200' onClick={exportCSV}>Export CSV</button>
+                <button className='border w-fit px-2 bg-amber-200 cursor-pointer' onClick={exportCSV}>Export CSV</button>
               </div>
             </div>
             <div className=" h-9/10 w-full flex justify-center items-center">

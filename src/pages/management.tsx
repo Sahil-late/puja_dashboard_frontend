@@ -213,7 +213,7 @@ const management = () => {
                     <div className="statuses flex gap-4">
                       {["active", "inactive"].map(item => (
                         <div key={item} className="status flex gap-2 items-center">
-                          <label htmlFor={item} className={`px-2 rounded-2xl ${item === 'active' ? 'bg-green-100 text-green-700' : 'bg-orange-100 text-orange-700'}`}>{item}</label>
+                          <label htmlFor={item} className={`px-2 rounded-2xl ${item === 'active' ? 'bg-green-100 text-green-700' : 'bg-orange-100 text-orange-700'} cursor-pointer`}>{item}</label>
                           <input
 
                             type="radio"
@@ -226,7 +226,7 @@ const management = () => {
                         </div>
                       ))}
                     </div>
-                    <button onClick={updateStatus} className='bg-blue-400 p-1 px-2 text-amber-400 rounded-2xl'>
+                    <button onClick={updateStatus} className='bg-blue-400 p-1 px-2 text-amber-400 rounded-2xl cursor-pointer'>
                       Update Status
                     </button>
                   </div>
@@ -268,7 +268,7 @@ const management = () => {
                   </div>
                 </div>
                 <div className="btn flex justify-center items-center">
-                  <button type='submit' className='w-3/4 border bg-amber-300 text-amber-800'>Add</button>
+                  <button type='submit' className='w-3/4 border bg-amber-300 text-amber-800 cursor-pointer'>Add</button>
                 </div>
               </div>
             </form>

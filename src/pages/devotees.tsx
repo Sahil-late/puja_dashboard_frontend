@@ -68,7 +68,7 @@ const devotee = () => {
               </div>
             </div>
             <div className="h-3/10 w-full flex justify-center items-center">
-              <button className='px-4 py-1 border bg-amber-300 rounded-2xl text-red-600 border-gray-600' onClick={() => window.open('http://localhost:3000/csv/allDevotees', '_blank')}>
+              <button className='px-4 py-1 border bg-amber-300 rounded-2xl text-red-600 border-gray-600 cursor-pointer' onClick={() => window.open('http://localhost:3000/csv/allDevotees', '_blank')}>
                 Export CSV
               </button>
             </div>

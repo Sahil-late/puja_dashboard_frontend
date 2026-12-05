@@ -224,7 +224,7 @@ const Settings = () => {
                     <div className="flex justify-end">
                       <button
                         type="submit"
-                        className="bg-amber-800 text-white px-4 py-2 rounded-lg flex items-center gap-2"
+                        className="bg-amber-800 text-white px-4 py-2 rounded-lg flex items-center gap-2 cursor-pointer"
                       >
                         <Save size={16} />
                         Save Changes
@@ -237,10 +237,10 @@ const Settings = () => {
 
               {/* Other Settings */}
               <div className="changePass p-3 w-full flex gap-2">
-                <button onClick={() => setChangePass(!changePass)} className="border p-3 rounded-xl flex-1 bg-amber-900 hover:bg-red-900">
+                <button onClick={() => setChangePass(!changePass)} className="border p-3 rounded-xl flex-1 bg-amber-900 hover:bg-red-900 cursor-pointer">
                   Change Password <span className={`text-[9px] ${changePass ? 'text-green-400' : 'text-red-200'}`}>({changePass ? 'true' : 'false'})</span>
                 </button>
-                <button onClick={() => setAddAdmin(!addAdmin)} className="border p-3 rounded-xl flex-1 bg-amber-900 hover:bg-red-900">
+                <button onClick={() => setAddAdmin(!addAdmin)} className="border p-3 rounded-xl flex-1 bg-amber-900 hover:bg-red-900 cursor-pointer">
                   Add Another Admin <span className={`text-[9px] ${addAdmin ? 'text-green-400' : 'text-red-200'}`}>({addAdmin ? 'true' : 'false'})</span>
                 </button>
               </div>
@@ -285,7 +285,7 @@ const Settings = () => {
 
                         <button
                           type="submit"
-                          className="bg-amber-900 hover:bg-red-900 p-3 rounded-lg text-white font-semibold border border-amber-300"
+                          className="bg-amber-900 hover:bg-red-900 p-3 rounded-lg text-white font-semibold border border-amber-300 cursor-pointer"
                         >
                           Update Password
                         </button>
@@ -320,7 +320,7 @@ const Settings = () => {
 
                         <button
                           type="submit"
-                          className="bg-amber-900 hover:bg-red-900 p-3 rounded-lg text-white font-semibold border border-amber-300"
+                          className="bg-amber-900 hover:bg-red-900 p-3 rounded-lg text-white font-semibold border border-amber-300 cursor-pointer"
                         >
                           Create Admin
                         </button>

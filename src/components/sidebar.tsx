@@ -104,7 +104,7 @@ const sidebar = () => {
                 <div className="extraspace h-2/3 flex justify-center">
                     <img className='bg-contain bg-no-repeat h-full' src="/trishul.png" loading='lazy' alt="trishul" />
                 </div>
-                <button onClick={handleLogout} className='flex gap-2 items-center justify-center hover:text-amber-800 '>
+                <button onClick={handleLogout} className='flex gap-2 items-center justify-center hover:text-amber-800 cursor-pointer'>
                     <img className='h-2/3' src="/logout.png" loading='lazy' alt="logout" />
                     <div>Logout</div>
                 </button>

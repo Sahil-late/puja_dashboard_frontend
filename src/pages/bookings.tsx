@@ -92,7 +92,7 @@ const bookings = () => {
                         <div className="part1 h-2/10 w-full flex flex-col justify-evenly items-center ">
                             <div className="search w-full  flex flex-col gap-2">
                                 <input onKeyDown={(e) => { if (e.key === 'Enter') searchBy(search) }} value={search} onChange={(e) => setSearch(e.target.value)} className='outline-0 px-2 bg-amber-500 rounded placeholder:text-sm' type="text" placeholder='search by Booking Id, Devotee' />
-                                <button onClick={() => searchBy(search)} className='border rounded-2xl bg-amber-800 text-gray-300'>search</button>
+                                <button onClick={() => searchBy(search)} className='border rounded-2xl bg-amber-800 text-gray-300 cursor-pointer'>search</button>
                             </div>
                             <div className="heading w-full">
                                 <h1 className='font-bold text-amber-200'>
@@ -108,7 +108,7 @@ const bookings = () => {
                                         <span className="text-orange-500">☷</span>
                                         All Bookings
                                     </h1>
-                                    <button onClick={exportCSV} className='px-2 text-sm border bg-amber-300 rounded-2xl text-red-600 border-gray-600' >
+                                    <button onClick={exportCSV} className='px-2 text-sm border bg-amber-300 rounded-2xl text-red-600 border-gray-600 cursor-pointer' >
                                         Export CSV
                                     </button>
                                 </div>
@@ -246,7 +246,7 @@ const bookings = () => {
                                         <div className="updateStatus flex justify-between">
                                             {["pending", "confirmed", "cancelled"].map(item => (
                                                 <div key={item} className="statuses flex gap-2 items-center">
-                                                    <label htmlFor={item}>{item}</label>
+                                                    <label htmlFor={item} className='cursor-pointer'>{item}</label>
                                                     <input
                                                         type="radio"
                                                         name="status"
@@ -257,7 +257,7 @@ const bookings = () => {
                                                     />
                                                 </div>
                                             ))}
-                                            <button onClick={updateStatus} className='bg-blue-400 p-1 px-2 text-amber-400 rounded-2xl'>
+                                            <button onClick={updateStatus} className='bg-blue-400 p-1 px-2 text-amber-400 rounded-2xl cursor-pointer'>
                                                 Update Status
                                             </button>
                                         </div>
