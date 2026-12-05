@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom';
 import { FetchData } from '../../utils/fetchData';
+import Loader from '../loader';
 
 const bookingTrends = () => {
     const navigate = useNavigate()
@@ -21,6 +22,8 @@ const bookingTrends = () => {
     
 
     return (
+         <>
+        {data && data.length !==0 ?
         <div className="h-18/20 w-full flex flex-col bg-gray-700 rounded-xl border border-gray-200 overflow-hidden ">
             <div className="h-9 shrink-0 w-full px-3 flex justify-between items-center border-b border-gray-100">
                 <h1 className="text-xs font-semibold text-gray-100 flex items-center gap-2">
@@ -93,6 +96,8 @@ const bookingTrends = () => {
                 </table>
             </div>
         </div>
+          : <Loader text='Recent Bookings' textStyle='text-red-300' loaderStyle={{color:'border-t-red-500'}}/>}
+        </>
     );
 };
 

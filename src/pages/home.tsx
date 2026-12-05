@@ -2,6 +2,7 @@ import CardsComp from '../components/home/cardsCom'
 import BookingTrends from '../components/home/bookingTrends'
 import PieCharts from '../components/home/pieChart'
 import RecentBookings from '../components/home/recentBookings'
+
 const dashboard = () => {
 
   return (

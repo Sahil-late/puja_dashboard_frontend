@@ -1,6 +1,7 @@
 import PieChart from '../charts/pieChart.tsx'
 import { FetchData } from '../../utils/fetchData.ts';
 import { useEffect, useState } from 'react';
+import Loader from '../loader.tsx';
 
 const pieChart = () => {
     const [data, setData] = useState<any>([]);
@@ -30,6 +31,8 @@ const pieChart = () => {
 
 
     return (
+        <>
+        {data && data.length !==0 ?
         <div className='h-18/20 w-full flex flex-col justify-center items-center bg-amber-900 text-amber-50'>
             <div className="header h-7 w-full px-2 flex justify-between items-center">
                 <h1>Bookings Status Distribution</h1>
@@ -59,7 +62,8 @@ const pieChart = () => {
                 </div>
 
             </div>
-        </div>
+        </div>: <Loader text='Booking Status' textStyle='text-orange-400' loaderStyle={{color:'border-t-green-500'}} />}
+        </>
     )
 }
 
